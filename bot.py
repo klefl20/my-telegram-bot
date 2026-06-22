@@ -1,11 +1,11 @@
 import asyncio
+import os
 import aiosqlite
 from aiogram import Bot, Dispatcher, types
 from aiogram.filters import Command
 from aiogram.types import InlineKeyboardMarkup, InlineKeyboardButton
 
-TOKEN = "8327546831:AAErF5J9hd6XHp31CauFQZ02pLLefl1hDR4"
-
+TOKEN = os.getenv("BOT_TOKEN")
 bot = Bot(token=TOKEN)
 dp = Dispatcher()
 
