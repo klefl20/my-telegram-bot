@@ -35,7 +35,7 @@ async def start(message: types.Message):
 
     # Inline кнопка
     keyboard = InlineKeyboardMarkup(inline_keyboard=[
-        [InlineKeyboardButton(text="ПОДКЛЮЧИТЬ ✅", url="https://t.me/твой_канал")]
+        [InlineKeyboardButton(text="ПОДКЛЮЧИТЬ ✅", url="https://t.me/Bedolaga_vpn_bot?start=reftg26")]
     ])
 
     await message.answer("Добро пожаловать!", reply_markup=keyboard)
